@@ -581,14 +581,8 @@ namespace Loader
             cheats.Clear();
             dllNames.Clear();
 
-            cheats.Add(new CheatInfo { Name = "NeverPaste", ResourceName = "neverpaste.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "Bankroll (Crashes all time)", ResourceName = "bankroll.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "Invincible.win", ResourceName = "invincible.win.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "ResolveCheat", ResourceName = "resolveheat.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "Cynth-", ResourceName = "cynth-.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "Velocity.cat", ResourceName = "velocity.cat.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "AttackWare", ResourceName = "attackware.dll", Updated = "" });
-            cheats.Add(new CheatInfo { Name = "Nexoriabeta", ResourceName = "nexoriabeta.dll", Updated = "" });
+            cheats.Add(new CheatInfo { Name = "Botox", ResourceName = "botox.dll", Updated = "" });
+            cheats.Add(new CheatInfo { Name = "Bankroll", ResourceName = "bankroll.dll", Updated = "" });
 
             foreach (var cheat in cheats)
             {
